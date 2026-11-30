@@ -1,0 +1,15 @@
+{
+	"appId": "com.peanutbrain.game",
+	"appName": "Peanut Brain",
+	"webDir": "dist",
+	"backgroundColor": "#04121a",
+	"server": {
+		"androidScheme": "https"
+	},
+	"android": {
+		"backgroundColor": "#04121a",
+		"allowMixedContent": false,
+		"webContentsDebuggingEnabled": false,
+		"adjustMarginsForEdgeToEdge": "disable"
+	}
+}
